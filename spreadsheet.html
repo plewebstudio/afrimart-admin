@@ -119,9 +119,12 @@
           button.disabled = true;
           loader.style.display = "inline-block";
 
-          fetch("https://african-store.onrender.com/api/v1/order-summary", {
-            method: "POST",
-          })
+          fetch(
+            "https://afrimart-backend-2lrr.onrender.com/api/v1/order-summary",
+            {
+              method: "POST",
+            }
+          )
             .then((response) => {
               if (!response.ok) {
                 throw new Error("Network response was not ok");

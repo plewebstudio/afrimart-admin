@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", function () {
   // Replace the URL below with your actual endpoint URL.
   const endpoint =
-    "https://african-store.onrender.com/api/v1/order/order-stats";
+    "https://afrimart-backend-2lrr.onrender.com/api/v1/order/order-stats";
 
   fetch(endpoint, {
     headers: {

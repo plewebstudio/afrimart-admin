@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", async function () {
-  const API_URL = "https://african-store.onrender.com/api/v1/auth/me";
+  const API_URL = "https://afrimart-backend-2lrr.onrender.com/api/v1/auth/me";
   const token = localStorage.getItem("token");
 
   if (!token) {
@@ -22,6 +22,7 @@ document.addEventListener("DOMContentLoaded", async function () {
   }
 
   async function fetchAdminStatus(token) {
+    console.log("GETTING ME");
     const response = await fetch(API_URL, {
       method: "GET",
       headers: {

@@ -140,8 +140,8 @@ document.getElementById("submitButton").addEventListener("click", async (e) => {
 
   // Determine endpoint URL (update or create)
   const url = productId
-    ? `https://african-store.onrender.com/api/v1/product/${productId}`
-    : `https://african-store.onrender.com/api/v1/product/create/${spanData[0].dataId}`;
+    ? `https://afrimart-backend-2lrr.onrender.com/api/v1/product/${productId}`
+    : `https://afrimart-backend-2lrr.onrender.com/api/v1/product/create/${spanData[0].dataId}`;
 
   try {
     const response = await fetch(url, {
@@ -193,7 +193,7 @@ if (productId) {
   async function fetchProductData() {
     try {
       const response = await fetch(
-        `https://african-store.onrender.com/api/v1/product/${productId}`,
+        `https://afrimart-backend-2lrr.onrender.com/api/v1/product/${productId}`,
         {
           headers: {
             Authorization: `Bearer ${tokenize}`,

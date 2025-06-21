@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   try {
     const response = await fetch(
-      "https://african-store.onrender.com/api/v1/order/order-items",
+      "https://afrimart-backend-2lrr.onrender.com/api/v1/order/order-items",
       {
         headers: {
           "Content-Type": "application/json",

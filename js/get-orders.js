@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", async function () {
   async function fetchOrders(page, filter = "") {
     try {
       const url = new URL(
-        "https://african-store.onrender.com/api/v1/order/pagination"
+        "https://afrimart-backend-2lrr.onrender.com/api/v1/order/pagination"
       );
       url.searchParams.append("page", page);
       url.searchParams.append("limit", limit);
@@ -164,7 +164,7 @@ document.addEventListener("DOMContentLoaded", async function () {
 
     try {
       const response = await fetch(
-        `https://african-store.onrender.com/api/v1/order/${orderId}`,
+        `https://afrimart-backend-2lrr.onrender.com/api/v1/order/${orderId}`,
         {
           method: "DELETE",
           headers: {
@@ -280,7 +280,7 @@ document.addEventListener("DOMContentLoaded", async function () {
     try {
       // Fetch all orders using a high limit (or a dedicated export endpoint)
       const url = new URL(
-        "https://african-store.onrender.com/api/v1/order/pagination"
+        "https://afrimart-backend-2lrr.onrender.com/api/v1/order/pagination"
       );
       url.searchParams.append("page", 1);
       url.searchParams.append("limit", 1000000); // High limit to get all orders

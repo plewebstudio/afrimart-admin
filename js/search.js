@@ -6,7 +6,7 @@ let allProducts = []; // Store fetched products
 (async function fetchProductList() {
   try {
     const response = await fetch(
-      "https://african-store.onrender.com/api/v1/product/normal",
+      "https://afrimart-backend-2lrr.onrender.com/api/v1/product/normal",
       {
         method: "GET",
       }
@@ -170,7 +170,7 @@ function addRowEventListeners(tr, productId) {
         });
 
         const deleteResponse = await fetch(
-          `https://african-store.onrender.com/api/v1/product/${productId}`,
+          `https://afrimart-backend-2lrr.onrender.com/api/v1/product/${productId}`,
           {
             method: "DELETE",
             headers: {

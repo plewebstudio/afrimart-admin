@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", async function () {
   // Fetch product names from the API and then initialize the form.
   try {
     const res = await fetch(
-      "https://african-store.onrender.com/api/v1/product/normal"
+      "https://afrimart-backend-2lrr.onrender.com/api/v1/product/normal"
     );
     const data = await res.json();
     foodItems = data.data.map((product) => product.name);
@@ -63,7 +63,7 @@ document.addEventListener("DOMContentLoaded", async function () {
   // Fetch the order details from the backend and populate the form.
   try {
     const orderRes = await fetch(
-      `https://african-store.onrender.com/api/v1/order/${orderId}`,
+      `https://afrimart-backend-2lrr.onrender.com/api/v1/order/${orderId}`,
       {
         headers: {
           "Content-Type": "application/json",
@@ -166,7 +166,7 @@ document.addEventListener("DOMContentLoaded", async function () {
 
       try {
         const updateRes = await fetch(
-          `https://african-store.onrender.com/api/v1/order/${orderId}`,
+          `https://afrimart-backend-2lrr.onrender.com/api/v1/order/${orderId}`,
           {
             method: "PUT", // or PATCH if your API supports it
             headers: {

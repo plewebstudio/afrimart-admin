@@ -32,7 +32,7 @@ document.getElementById("messageForm").addEventListener("submit", async (e) => {
   try {
     // Call the admin API endpoint with the token in headers
     const response = await fetch(
-      "https://african-store.onrender.com/api/v1/admin-review",
+      "https://afrimart-backend-2lrr.onrender.com/api/v1/admin-review",
       {
         method: "POST",
         headers: {

@@ -5,7 +5,7 @@ const token = localStorage.getItem("token");
 // (async function getCategories() {
 //   try {
 //     const response = await fetch(
-//       "https://african-store.onrender.com/api/v1/category/",
+//       "https://afrimart-backend-2lrr.onrender.com/api/v1/category/",
 //       {
 //         method: "GET",
 //         headers: {
@@ -39,7 +39,7 @@ catBtn.addEventListener("click", async (e) => {
 
   try {
     const response = await fetch(
-      "https://african-store.onrender.com/api/v1/category/",
+      "https://afrimart-backend-2lrr.onrender.com/api/v1/category/",
       {
         method: "POST",
         headers: {
@@ -132,7 +132,7 @@ async function renderCategoryList(filteredCategories) {
   categoryList.innerHTML = "";
 
   const response = await fetch(
-    "https://african-store.onrender.com/api/v1/category/",
+    "https://afrimart-backend-2lrr.onrender.com/api/v1/category/",
     {
       method: "GET",
       headers: {

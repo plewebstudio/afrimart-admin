@@ -13,7 +13,7 @@ loginButton.addEventListener("click", async () => {
   try {
     // Send the POST request to the API
     const response = await fetch(
-      "https://african-store.onrender.com/api/v1/auth/login",
+      "https://afrimart-backend-2lrr.onrender.com/api/v1/auth/login",
       {
         method: "POST",
         headers: {

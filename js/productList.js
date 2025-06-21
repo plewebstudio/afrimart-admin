@@ -8,7 +8,7 @@ const limit = 10;
 let activeFilter = "all"; // Default filter
 
 async function fetchProducts(page = 1, filter = "all") {
-  let url = `https://african-store.onrender.com/api/v1/product/product-admin?page=${page}&limit=${limit}`;
+  let url = `https://afrimart-backend-2lrr.onrender.com/api/v1/product/product-admin?page=${page}&limit=${limit}`;
   if (filter === "new") {
     url += "&filterType=new";
   } else if (filter === "low") {
@@ -188,7 +188,7 @@ exportBtn.addEventListener("click", async () => {
 
     // Call the new export endpoint with the active filter and token authorization
     const response = await fetch(
-      `https://african-store.onrender.com/api/v1/product-spread/export?filter=${activeFilter}`,
+      `https://afrimart-backend-2lrr.onrender.com/api/v1/product-spread/export?filter=${activeFilter}`,
       {
         headers: {
           Authorization: `Bearer ${token}`,

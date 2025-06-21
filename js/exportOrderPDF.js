@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     try {
       const response = await fetch(
-        `https://african-store.onrender.com/api/v1/order/${orderId}`,
+        `https://afrimart-backend-2lrr.onrender.com/api/v1/order/${orderId}`,
         {
           method: "GET",
           headers: {

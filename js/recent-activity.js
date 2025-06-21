@@ -2,7 +2,7 @@ document.addEventListener("DOMContentLoaded", async function () {
   console.log("RECENT ACTIVITY");
   try {
     const response = await fetch(
-      "https://african-store.onrender.com/api/v1/order/recent-activity",
+      "https://afrimart-backend-2lrr.onrender.com/api/v1/order/recent-activity",
       {
         headers: {
           "Content-Type": "application/json",
