@@ -66,6 +66,7 @@ console.log(productId);
 document.getElementById("submitButton").addEventListener("click", async (e) => {
   e.preventDefault();
 
+  document.getElementById("submitButton").disabled = true;
   const button = document.getElementById("submitButton");
   const spinner = document.createElement("span");
   spinner.classList.add("spinner");
@@ -180,6 +181,7 @@ document.getElementById("submitButton").addEventListener("click", async (e) => {
       icon: "error",
     });
   } finally {
+    document.getElementById("submitButton").disabled = false;
     spinner.remove();
   }
 });

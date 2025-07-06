@@ -39,20 +39,12 @@ document.addEventListener("DOMContentLoaded", async function () {
   }
 
   function disableApplication(title, message) {
-    // document.body.innerHTML = `<h2 style="text-align: center; color: red; margin-top: 20px;">
-    //   ${message} Redirecting...
-    // </h2>`;
-
-    // setTimeout(() => {
-    //   window.location.href = "/login"; // Redirect to login page
-    // }, 3000);
-
     Swal.fire({
       title,
       text: message,
       icon: "error",
       showConfirmButton: false,
-      timer: 2000, // Auto close in 2 seconds
+      timer: 2000,
     });
 
     setTimeout(() => {

@@ -2,36 +2,9 @@ const catBtn = document.querySelector("#create-category-btn");
 const catInput = document.querySelector("#newCategoryInput");
 const token = localStorage.getItem("token");
 
-// (async function getCategories() {
-//   try {
-//     const response = await fetch(
-//       "https://afrimart-backend-2lrr.onrender.com/api/v1/category/",
-//       {
-//         method: "GET",
-//         headers: {
-//           "Content-Type": "application/json",
-//           Authorization: `Bearer ${token}`,
-//         },
-//       }
-//     );
-
-//     if (!response.ok) {
-//       const errorData = await response.json();
-//       throw new Error(`Failed: ${errorData.message}`);
-//     }
-
-//     const resjson = await response.json();
-//     categories = resjson.data;
-
-//     console.log(categories);
-//     localStorage.setItem("categories", )
-//   } catch (error) {
-//     console.log(error);
-//   }
-// })();
-
 catBtn.addEventListener("click", async (e) => {
   e.preventDefault();
+  catBtn.disabled = true;
 
   const spinner = document.createElement("span");
   spinner.classList.add("spinner");
@@ -84,6 +57,13 @@ catBtn.addEventListener("click", async (e) => {
 
     catInput.value = " ";
     spinner.remove();
+
+    setTimeout(() => {
+      window.location.reload();
+    }, 2000);
+  } finally {
+    spinner.remove();
+    catBtn.disabled = false;
 
     setTimeout(() => {
       window.location.reload();

@@ -26,6 +26,7 @@ loginButton.addEventListener("click", async () => {
     // Handle the response
     if (response.ok) {
       const result = await response.json();
+      console.log(result);
 
       localStorage.setItem("token", result.token);
 
