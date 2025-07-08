@@ -68,7 +68,7 @@ catBtn.addEventListener("click", async (e) => {
     setTimeout(() => {
       window.location.reload();
     }, 2000);
-  }
+  }  
 });
 
 const categories = [

@@ -1,4 +1,5 @@
 // Select product list container
+const token = localStorage.getItem("token");
 const productLists = document.getElementById("productList");
 let allProducts = []; // Store fetched products
 
@@ -148,14 +149,31 @@ function addRowEventListeners(tr, productId) {
     const productId = tr.dataset.id;
 
     // SweetAlert Confirmation Dialog
+    // const confirmResult = await Swal.fire({
+    //   title: "Delete Product?",
+    //   text: "You won't be able to revert this!",
+    //   icon: "warning",
+    //   showCancelButton: true,
+    //   confirmButtonColor: "#3085d6",
+    //   cancelButtonColor: "#d33",
+    //   confirmButtonText: "Yes, delete it!",
+    // });
+
     const confirmResult = await Swal.fire({
       title: "Delete Product?",
       text: "You won't be able to revert this!",
       icon: "warning",
       showCancelButton: true,
-      confirmButtonColor: "#3085d6",
-      cancelButtonColor: "#d33",
       confirmButtonText: "Yes, delete it!",
+      cancelButtonText: "Cancel",
+      didRender: () => {
+        const confirmBtn = document.querySelector(".swal2-confirm");
+        const cancelBtn = document.querySelector(".swal2-cancel");
+        confirmBtn.style.backgroundColor = "#3085d6";
+        confirmBtn.style.color = "#fff";
+        cancelBtn.style.backgroundColor = "#d33";
+        cancelBtn.style.color = "#fff";
+      },
     });
 
     if (confirmResult.isConfirmed) {
