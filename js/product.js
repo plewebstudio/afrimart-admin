@@ -219,13 +219,14 @@ if (productId) {
 
   // Populate form fields
   function populateForm(product) {
+    console.log(product);
     document.getElementById("productName").value = product.name;
     document.getElementById("productDescription").value = product.description;
     document.getElementById("basePrice").value = product.BasePrice;
     document.getElementById("StockQuantity").value = product.StockQuantity;
     document.getElementById("discount").value = product.discount || 0;
     document.getElementById("discount-type").value =
-      product.discountType || "no-discount";
+      product.DiscountType || "no-discount";
 
     document.querySelector("#quantityKg").value = product.Variants;
     console.log(product);
